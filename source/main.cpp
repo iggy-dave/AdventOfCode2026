@@ -101,8 +101,10 @@ int main()
     catch (const std::exception& exception)
     {
         std::cerr << "Error: " << exception.what() << '\n';
-        return EXIT_FAILURE;
     }
+    
+	std::cout << "\nPress Enter to exit...";
+	std::cin.get();
 
     return EXIT_SUCCESS;
 }
