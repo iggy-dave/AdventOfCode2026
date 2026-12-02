@@ -2,7 +2,7 @@
 
 #include <string>
 
-std::string Day7C1::Solve(const std::vector<std::string>& Input) const
+std::string Day7C1::Solve(const std::vector<std::string>& Input)
 {
     (void)Input;
     return "Not implemented";

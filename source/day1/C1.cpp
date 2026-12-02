@@ -7,7 +7,7 @@
 
 using Entry = std::pair<int, int>;
 
-std::string Day1C1::Solve(const std::vector<std::string>& Input) const
+std::string Day1C1::Solve(const std::vector<std::string>& Input)
 {
     std::unordered_map<int, int> numberMap;
     
