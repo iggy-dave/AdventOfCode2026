@@ -23,10 +23,10 @@ std::string Day3C1::Solve(const std::vector<std::string>& Input)
 int Day3C1::FindSquaresFor(const std::vector<std::string>& Input, int X, int Y)
 {
     int foundSquares = 0;
-    const int totalLines = Input.size();
+    const int totalLines = (int)Input.size();
 
     const std::string& line = Input[Y];
-    const int lineSize = line.size();
+    const int lineSize = (int)line.size();
 
     for (int x = X + 1; x < lineSize; ++x)
     {
