@@ -8,6 +8,10 @@ class Utils
 public:
     static std::vector<std::string> ReadLines(const std::string& FilePath);
     static std::string Trim(const std::string& Value);
+    static bool SubstringBetween(const std::string& Value, const std::string& StartSubstring, const std::string& EndSubstring, std::string& Result);
+    static bool SubstringBefore(const std::string& Value, const std::string& Substring, std::string& Result);
+    static bool SubstringAfter(const std::string& Value, const std::string& Substring, std::string& Result);
     static std::vector<std::string> Split(const std::string& Value, char Delimiter);
+    static std::vector<std::string> Split(const std::string& Value, const std::string& Delimiter);
     static bool IsInteger(const std::string& Value);
 };
