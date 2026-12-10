@@ -2,11 +2,7 @@
 
 #include "../Challenge.h"
 
-struct Coord 
-{
-    int X = 0;
-    int Y = 0;
-};
+struct Coord;
 
 class Day7C1 final : public Challenge
 {

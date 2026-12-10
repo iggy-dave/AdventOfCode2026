@@ -3,6 +3,12 @@
 #include <string>
 #include <vector>
 
+struct Coord
+{
+	int X = 0;
+	int Y = 0;
+};
+
 class Utils
 {
 public:
