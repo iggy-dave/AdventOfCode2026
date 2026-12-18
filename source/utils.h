@@ -7,6 +7,14 @@ struct Coord
 {
 	int X = 0;
 	int Y = 0;
+
+	bool operator<(const Coord& Other) const
+	{
+		if (X != Other.X)
+			return X < Other.X;
+
+		return Y < Other.Y;
+	}
 };
 
 class Utils
