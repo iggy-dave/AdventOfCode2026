@@ -6,16 +6,6 @@
 
 std::string Day7C1::Solve(const std::vector<std::string>& Input)
 {
-    std::string shovelCommand = "";
-    for (const std::string& line : Input)
-    {
-        if (line.find("SHOVEL") != std::string::npos)
-        {
-            shovelCommand = line;
-            break;
-        }
-    }
-
     Coord result = ParseCommand("SHOVEL", Input);
     return std::to_string(result.X) + "," + std::to_string(result.Y);
 }
