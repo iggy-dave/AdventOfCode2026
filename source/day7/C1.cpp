@@ -7,7 +7,7 @@
 std::string Day7C1::Solve(const std::vector<std::string>& Input)
 {
     Coord result = ParseCommand("SHOVEL", Input);
-    return std::to_string(result.X) + "," + std::to_string(result.Y);
+    return result.ToString();
 }
 
 Coord Day7C1::ParseCommand(const std::string& Command, const std::vector<std::string>& Input)

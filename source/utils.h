@@ -8,6 +8,11 @@ struct Coord
 	int X = 0;
 	int Y = 0;
 
+	std::string ToString() const
+	{
+		return std::to_string(X) + "," + std::to_string(Y);
+	}
+
 	bool operator<(const Coord& Other) const
 	{
 		if (X != Other.X)
