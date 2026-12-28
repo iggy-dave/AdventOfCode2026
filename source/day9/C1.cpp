@@ -8,8 +8,8 @@
 
 std::string Day9C1::Solve(const std::vector<std::string>& Input)
 {
-    Height = Input.size();
-    Width = Input[0].length();
+    Height = (int)Input.size();
+    Width = (int)Input[0].length();
     std::vector<std::vector<char>> grid(Height, std::vector<char>(Width, '.'));
 
     //fill grid
