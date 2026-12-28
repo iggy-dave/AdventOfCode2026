@@ -25,6 +25,8 @@ public:
     static bool SubstringBetween(const std::string& Value, const std::string& StartSubstring, const std::string& EndSubstring, std::string& Result);
     static bool SubstringBefore(const std::string& Value, const std::string& Substring, std::string& Result);
     static bool SubstringAfter(const std::string& Value, const std::string& Substring, std::string& Result);
+	static bool StringContains(const std::string& Value, const std::string& Substring);
+	static bool StringContains(const std::string& Value, const char Delim);
     static std::vector<std::string> Split(const std::string& Value, char Delimiter);
     static std::vector<std::string> Split(const std::string& Value, const std::string& Delimiter);
     static bool IsInteger(const std::string& Value);

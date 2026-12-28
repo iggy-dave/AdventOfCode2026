@@ -87,6 +87,18 @@ bool Utils::SubstringAfter(const std::string& Value, const std::string& Substrin
 	return true;
 }
 
+bool Utils::StringContains(const std::string& Value, const char Delim)
+{
+	const size_t pos = Value.find(Delim);
+	return pos != std::string::npos;
+}
+
+bool Utils::StringContains(const std::string& Value, const std::string& Substring)
+{
+	const size_t pos = Value.find(Substring);
+	return pos != std::string::npos;
+}
+
 std::vector<std::string> Utils::Split(const std::string& Value, char Delimiter)
 {
     std::vector<std::string> parts;
